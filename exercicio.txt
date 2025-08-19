@@ -1,0 +1,2 @@
+Este arquivo foi criado para a prática com Git e GitHub.
+Faz parte do exercício de fixação do Apêndice A do livro Engenharia de Software moderna.
